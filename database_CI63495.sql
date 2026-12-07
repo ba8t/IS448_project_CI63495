@@ -8,7 +8,7 @@ DROP TABLE IF EXISTS AdminUser_CI63495;
 
 SET FOREIGN_KEY_CHECKS = 1;
 
--- 1. Admin Users Table
+-- Admin Users Table
 CREATE TABLE AdminUser_CI63495 (
     admin_id INT AUTO_INCREMENT PRIMARY KEY,
     username VARCHAR(50) NOT NULL UNIQUE,
@@ -16,14 +16,14 @@ CREATE TABLE AdminUser_CI63495 (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
--- 2. Categories Table
+-- Categories Table
 CREATE TABLE Category_CI63495 (
     category_id INT AUTO_INCREMENT PRIMARY KEY,
     category_name VARCHAR(100) NOT NULL,
     description TEXT
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
--- 3. Products Table (linked to Category_CI63495)
+-- Products Table (linked to Category_CI63495)
 CREATE TABLE Product_CI63495 (
     product_id INT AUTO_INCREMENT PRIMARY KEY,
     category_id INT NOT NULL,
@@ -39,7 +39,7 @@ CREATE TABLE Product_CI63495 (
         ON UPDATE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
--- 4. Contact Form Submissions Table
+-- Contact Form Submissions Table
 CREATE TABLE Contact_CI63495 (
     contact_id INT AUTO_INCREMENT PRIMARY KEY,
     name VARCHAR(100) NOT NULL,
@@ -48,7 +48,7 @@ CREATE TABLE Contact_CI63495 (
     submitted_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
--- 5. Site Theme Colors Table
+-- Site Theme Colors Table
 CREATE TABLE SiteTheme_CI63495 (
     theme_id INT PRIMARY KEY,
     h1_color VARCHAR(7) NOT NULL DEFAULT '#0a6814',
@@ -60,11 +60,10 @@ CREATE TABLE SiteTheme_CI63495 (
     footer_color VARCHAR(7) NOT NULL DEFAULT '#0a6814'
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
--- Demo admin account (automatically upgraded to a bcrypt hash on first visit to admin_login_CI63495.php)
 INSERT INTO AdminUser_CI63495 (username, password_hash) VALUES
 ('admin', 'NEEDS_INIT');
 
--- Default site theme row
+-- Site theme row
 INSERT INTO SiteTheme_CI63495
     (theme_id, h1_color, h2_color, h3_color, p_color, header_color, body_color, footer_color)
 VALUES
@@ -88,6 +87,9 @@ INSERT INTO Product_CI63495 (category_id, name, description, price, image_path) 
 (3, 'Vanilla Bean Milkshake', 'Creamy hand-spun vanilla ice cream shake topped with whipped cream.', 5.50, 'images/milkshake.jpg'),
 (4, 'Warm Chocolate Brownie', 'Rich fudgy chocolate brownie served warm with a dusting of powdered sugar.', 4.95, 'images/brownie.jpg');
 
--- Sample customer inquiry
+-- Sample customer
 INSERT INTO Contact_CI63495 (name, email, message) VALUES
 ('Alex Morgan', 'alex.morgan@example.com', 'Hi! Do you offer gluten-free buns for your burgers?');
+
+-- Commit
+COMMIT;
