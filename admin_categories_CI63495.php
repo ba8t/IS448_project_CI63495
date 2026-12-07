@@ -6,7 +6,7 @@ require_once 'admin_header_CI63495.php';
 $message = '';
 $error = '';
 
-// Handle Add, Edit, and Delete form submissions
+// Add, Edit, and Delete form submissions
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $action = isset($_POST['action']) ? $_POST['action'] : '';
 

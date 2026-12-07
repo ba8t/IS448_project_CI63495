@@ -36,7 +36,7 @@ function resolve_product_image($currentPath, &$uploadNotice) {
     return $imagePath;
 }
 
-// Handle Add, Edit, and Delete submissions
+// Add, Edit, and Delete submissions
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $action = isset($_POST['action']) ? $_POST['action'] : '';
 

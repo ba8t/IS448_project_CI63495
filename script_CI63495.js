@@ -1,4 +1,3 @@
-// Toggle Categories dropdown on click (helpful on touch screens and mobile)
 document.addEventListener('DOMContentLoaded', function () {
     var dropdownToggle = document.getElementById('categoryDropdownBtn');
     var dropdownWrapper = document.getElementById('categoryDropdown');
@@ -17,7 +16,7 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // Simple client-side validation for the Contact form
+    // Validation for the Contact form
     var contactForm = document.getElementById('contactForm');
     if (contactForm) {
         contactForm.addEventListener('submit', function (event) {
@@ -39,7 +38,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 });
 
-// Reusable confirmation dialog for Admin delete buttons
+// Confirmation message for Admin delete buttons
 function confirmDelete(itemLabel) {
     return confirm('Are you sure you want to delete ' + itemLabel + '? This action cannot be undone.');
 }

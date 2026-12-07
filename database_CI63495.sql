@@ -1,7 +1,3 @@
--- IS 448 Final Project Database Schema & Seed Data
--- Student Campus ID: CI63495
--- Restaurant: Retriever Grill
-
 SET FOREIGN_KEY_CHECKS = 0;
 
 DROP TABLE IF EXISTS Product_CI63495;
@@ -63,10 +59,6 @@ CREATE TABLE SiteTheme_CI63495 (
     body_color VARCHAR(7) NOT NULL DEFAULT '#f5f5f5',
     footer_color VARCHAR(7) NOT NULL DEFAULT '#0a6814'
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
-
--- ==========================================
--- SEED DATA
--- ==========================================
 
 -- Demo admin account (automatically upgraded to a bcrypt hash on first visit to admin_login_CI63495.php)
 INSERT INTO AdminUser_CI63495 (username, password_hash) VALUES

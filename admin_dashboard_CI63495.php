@@ -3,7 +3,6 @@ $adminPageTitle = 'Dashboard';
 $activeAdminNav = '';
 require_once 'admin_header_CI63495.php';
 
-// Quick overview counts
 $catCount = 0;
 $prodCount = 0;
 $msgCount = 0;

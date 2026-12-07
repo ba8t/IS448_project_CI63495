@@ -23,7 +23,6 @@ $searchValue = isset($_GET['q']) ? trim($_GET['q']) : '';
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo e($pageTitle); ?> - Retriever Grill</title>
     <link rel="stylesheet" href="style_CI63495.css">
-    <!-- Admin-controlled theme colors loaded from SiteTheme_CI63495 -->
     <style>
         body {
             background-color: <?php echo e($theme['body_color']); ?>;

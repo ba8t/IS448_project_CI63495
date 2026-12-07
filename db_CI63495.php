@@ -1,9 +1,8 @@
 <?php
-// Database configuration for UMBC MariaDB server
 $db_host = 'studentdb-maria.gl.umbc.edu';
-$db_user = 'CI63495';     // Replace with your UMBC GL username (e.g., jdoe1)
-$db_pass = 'CI63495';       // Replace with your UMBC MariaDB password
-$db_name = 'CI63495';     // Usually identical to your UMBC GL username
+$db_user = 'CI63495';
+$db_pass = 'CI63495';
+$db_name = 'CI63495';
 
 $conn = new mysqli($db_host, $db_user, $db_pass, $db_name);
 
@@ -13,7 +12,6 @@ if ($conn->connect_error) {
 
 $conn->set_charset('utf8mb4');
 
-// Helper function to load current site colors from SiteTheme_CI63495
 function get_site_theme($conn) {
     $defaults = array(
         'h1_color'     => '#0a6814',
@@ -38,7 +36,6 @@ function get_site_theme($conn) {
     return $defaults;
 }
 
-// Helper for safe HTML output
 function e($str) {
     return htmlspecialchars((string)$str, ENT_QUOTES, 'UTF-8');
 }

@@ -8,7 +8,6 @@ if (!empty($_SESSION['admin_logged_in']) && $_SESSION['admin_logged_in'] === tru
     exit();
 }
 
-// First-run setup: replace 'NEEDS_INIT' with a genuine PHP password_hash() for the demo admin account
 $initCheck = $conn->prepare("SELECT admin_id, password_hash FROM AdminUser_CI63495 WHERE username = 'admin' LIMIT 1");
 $initCheck->execute();
 $initRes = $initCheck->get_result();
