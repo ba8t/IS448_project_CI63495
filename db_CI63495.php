@@ -1,9 +1,9 @@
 <?php
 // Database configuration for UMBC MariaDB server
 $db_host = 'studentdb-maria.gl.umbc.edu';
-$db_user = 'YOUR_UMBC_USERNAME';     // Replace with your UMBC GL username (e.g., jdoe1)
-$db_pass = 'YOUR_DB_PASSWORD';       // Replace with your UMBC MariaDB password
-$db_name = 'YOUR_UMBC_USERNAME';     // Usually identical to your UMBC GL username
+$db_user = 'CI63495';     // Replace with your UMBC GL username (e.g., jdoe1)
+$db_pass = 'CI63495';       // Replace with your UMBC MariaDB password
+$db_name = 'CI63495';     // Usually identical to your UMBC GL username
 
 $conn = new mysqli($db_host, $db_user, $db_pass, $db_name);
 
